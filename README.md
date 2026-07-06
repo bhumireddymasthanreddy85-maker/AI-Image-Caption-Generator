@@ -1,3 +1,4 @@
+
 # 🖼️ AI Image Caption Generator
 
 ## 📌 Project Overview
@@ -79,3 +80,5 @@ streamlit run streamlit_app.py
 **Bhumireddy Masthanreddy**
 
 AI & Data Analytics Enthusiast
+
+
