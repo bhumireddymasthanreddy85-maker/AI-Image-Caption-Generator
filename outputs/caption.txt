@@ -1,0 +1,2 @@
+Image: images/sample.jpg
+Caption: a tiger walking on a log
